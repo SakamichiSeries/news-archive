@@ -1,6 +1,16 @@
 {
   "news": [
     {
+      "category": "media",
+      "code": "M02259",
+      "title": "「櫻坂チャンネル」にて「【裏側】アニラではむ大量発生！？松田里奈卒業セレモニーで空も号泣…！」を公開！",
+      "caption": "",
+      "link": "https://sakurazaka46.com/s/s46/news/detail/M02259",
+      "pubdate": "2026/12/01 21:00:00",
+      "thumbnail": null,
+      "content": "「櫻坂チャンネル」にて「【裏側】アニラではむ大量発生！？松田里奈卒業セレモニーで空も号泣&hellip;！」を公開いたしました。<br />ぜひご覧ください。<br /><div><br /><a href=\"https://youtu.be/jc4KC435qxg\">櫻坂チャンネル「【裏側】アニラではむ大量発生！？松田里奈卒業セレモニーで空も号泣&hellip;！」はコチラ</a><br /><br /><iframe width=\"640\" height=\"360\" src=\"https://www.youtube.com/embed/jc4KC435qxg?si=n7mRPSGXahuKXkHn\" title=\"YouTube video player\" frameborder=\"0\" allow=\"accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share\" referrerpolicy=\"strict-origin-when-cross-origin\" allowfullscreen=\"allowfullscreen\"></iframe></div>"
+    },
+    {
       "category": "other",
       "code": "O100107",
       "title": "【重要】2026年12月14日（月）23:00～ システムメンテナンス実施のお知らせ",
@@ -21,5 +31,5 @@
       "content": "12月4日(金)12:00～映像配信サービス「Lemino」にて櫻坂46「5th TOUR 2025 &ldquo;Addiction&rdquo;-広島公演-」の独占配信が決定いたしました。<br />12月4日(金)12:00～12月11日(金)11:59までの期間限定で配信いたします。<br />詳しくは特設ページをご覧ください。<br /><br /><img src=\"https://sakurazaka46.com/files/14/IMG_6814.jpeg\" alt=\"\" width=\"1920\" height=\"1080\" /><br /><br />＜配信概要＞<br />■タイトル：櫻坂46 ライブアーカイブ Vol.7 5th TOUR 2025 &ldquo;Addiction&rdquo; -広島公演-<br />■出演：櫻坂46<br />■初回配信期間：2026 年12 月4 日（金）正午～2026 年12 月11 日（金）昼11:59<br />■再配信期間：2027 年1 月1 日（金）正午～2027 年1 月8 日（金）昼11:59<br />■視聴可能プラン：Lemino プレミアム（月額1,540 円（税込）※1、初回初月無料※2）、櫻坂46 パック （月額200 円（税込））<br />■特設ページ：<br /><a href=\"https://lemino.docomo.ne.jp/ft/0000045/?utm_source=lemino&utm_medium=other&u tm_campaign=lemino_202612_nr-s46LP-1201\">https://lemino.docomo.ne.jp/ft/0000045/</a><br /><br />"
     }
   ],
-  "count": "2"
+  "count": "3"
 }
