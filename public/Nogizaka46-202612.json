@@ -1,6 +1,16 @@
 {
   "news": [
     {
+      "category": "web",
+      "code": "102470",
+      "title": "「乃木坂配信中」にて「【古着】遠藤と筒井が日本最大級のヴィンテージの祭典VCMにいってみた！」を公開！",
+      "caption": "",
+      "link": "https://www.nogizaka46.com/s/n46/news/detail/102470",
+      "pubdate": "2026/12/04 22:00:00",
+      "thumbnail": null,
+      "content": "公式YouTubeチャンネル「乃木坂配信中」にて<br />・【古着】遠藤と筒井が日本最大級のヴィンテージの祭典VCMにいってみた！<br />を公開いたしました！<br /><br />遠藤さくらと筒井あやめが古着の祭典「VCM」にいってきました！<br />たくさんのヴィンテージを前に圧倒される2人が楽しく買い物する姿をお届けします！<br />ぜひご覧ください！<br /><br />動画はこちら！<br /><iframe width=\"560\" height=\"315\" src=\"https://www.youtube.com/embed/osA3MuM48mk\" title=\"YouTube video player\" frameborder=\"0\" allow=\"accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share\" referrerpolicy=\"strict-origin-when-cross-origin\" allowfullscreen=\"allowfullscreen\"></iframe><br /><a href=\"https://youtu.be/osA3MuM48mk\" target=\"_blank\">https://youtu.be/osA3MuM48mk</a><br /><br />チャンネル登録もよろしくお願いします！<br /><a href=\"https://www.youtube.com/c/nogizakahaishinchu\" target=\"_blank\">https://www.youtube.com/c/nogizakahaishinchu</a>"
+    },
+    {
       "category": "mobile",
       "code": "102467",
       "title": "【のぎ動画】あやめにオススメ！#11「巨大生物をオススメ！」配信開始！",
@@ -129,5 +139,5 @@
       "content": "いつも「乃木坂46公式サイト」をご利用いただきまして、誠にありがとうございます。<br /><br />このたび、システムの安定性および安全性の向上を目的として、下記の日程でシステムメンテナンスを実施いたします。<br />メンテナンス期間中は、サイトへのアクセスおよび各種サービスをご利用いただけません。<br />お客様にはご不便、ご迷惑をおかけいたしますが、何卒ご理解とご協力のほどよろしくお願い申し上げます。<br /><br />■システムメンテナンス期間<br />2026年12月14日(月)23:00 ～ 12月15日(火)7:00（予定）<br />※作業状況により、メンテナンス終了時間が前後する場合がございます。<br /><br />今後も変わらぬご愛顧を賜りますようよろしくお願い申し上げます。"
     }
   ],
-  "count": "11"
+  "count": "12"
 }
