@@ -1,6 +1,16 @@
 {
   "news": [
     {
+      "category": "web",
+      "code": "102488",
+      "title": "「乃木坂配信中」にて12月14日(月)19時より「乃木坂46分TV 6期生全国ツアー2026 FINAL! 前々夜祭！」生配信決定！",
+      "caption": "",
+      "link": "https://www.nogizaka46.com/s/n46/news/detail/102488",
+      "pubdate": "2026/12/12 17:00:00",
+      "thumbnail": null,
+      "content": "「乃木坂配信中」にて12月14日(月)19時より「乃木坂46分TV 6期生全国ツアー2026 FINAL! 前々夜祭！」生配信が決定いたしました！<br /><br />FINAL公演の前々夜祭として「乃木坂46分TV」特別生配信を行い、全国ツアーの思い出エピソードやサプライズだったあの瞬間を振り返ります！<br /><br />ぜひご覧ください！<br /><br />配信はこちらから！<br /><iframe width=\"560\" height=\"315\" src=\"https://www.youtube.com/embed/da-MhGLougA?si=rp8LZC5522K_hdED\" title=\"YouTube video player\" frameborder=\"0\" allow=\"accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share\" referrerpolicy=\"strict-origin-when-cross-origin\" allowfullscreen=\"allowfullscreen\"></iframe><br /><a href=\"https://youtube.com/live/da-MhGLougA\" target=\"_blank\">https://youtube.com/live/da-MhGLougA</a><br /><br />▼6期生全国ツアー2026 FINAL!<br />12月16日(水)開演18:30＠日本武道館<br /><a href=\"https://www.nogizaka46.com/s/n46/page/6thgen_tour2026\" target=\"_blank\">https://www.nogizaka46.com/s/n46/page/6thgen_tour2026</a><br />配信チケット販売中！「6期生グラビア Nogizaka Colorsアルバム」付き視聴チケットも！"
+    },
+    {
       "category": "other",
       "code": "102487",
       "title": "メンバーへの誹謗中傷等について",
@@ -338,5 +348,5 @@
       "content": "いつも「乃木坂46公式サイト」をご利用いただきまして、誠にありがとうございます。<br /><br />このたび、システムの安定性および安全性の向上を目的として、下記の日程でシステムメンテナンスを実施いたします。<br />メンテナンス期間中は、サイトへのアクセスおよび各種サービスをご利用いただけません。<br />お客様にはご不便、ご迷惑をおかけいたしますが、何卒ご理解とご協力のほどよろしくお願い申し上げます。<br /><br />■システムメンテナンス期間<br />2026年12月14日(月)23:00 ～ 12月15日(火)7:00（予定）<br />※作業状況により、メンテナンス終了時間が前後する場合がございます。<br /><br />今後も変わらぬご愛顧を賜りますようよろしくお願い申し上げます。"
     }
   ],
-  "count": "30"
+  "count": "31"
 }
