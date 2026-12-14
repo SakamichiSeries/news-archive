@@ -1,8 +1,8 @@
 name: Scraper
 
 on:
-  schedule:
-    - cron: '30 * * * *'
+  # schedule:
+  #   - cron: '30 * * * *'
   workflow_dispatch:
 
 permissions:
@@ -89,13 +89,13 @@ jobs:
         id: deployment
         uses: actions/deploy-pages@v4
 
-      # 5. Wait and Trigger Self (Optional: only if you want a continuous loop)
-      - name: Wait and Trigger Self
-        if: always() # Keeps the loop going regardless of current run status
-        env:
-          GH_TOKEN: ${{ secrets.PAT }}
-        run: |
-          echo "Waiting 180 seconds..."
-          sleep 180
-          echo "Triggering next run..."
-          gh workflow run scraper.yml --repo SakamichiSeries/news-archive || date
+      # # 5. Wait and Trigger Self (Optional: only if you want a continuous loop)
+      # - name: Wait and Trigger Self
+      #   if: always() # Keeps the loop going regardless of current run status
+      #   env:
+      #     GH_TOKEN: ${{ secrets.PAT }}
+      #   run: |
+      #     echo "Waiting 180 seconds..."
+      #     sleep 180
+      #     echo "Triggering next run..."
+      #     gh workflow run scraper.yml --repo SakamichiSeries/news-archive || date
