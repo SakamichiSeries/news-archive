@@ -1,6 +1,16 @@
 {
   "news": [
     {
+      "category": "live",
+      "code": "102498",
+      "title": "2027年3月7日(日)の「CREATEs presents IDOL RUNWAY COLLECTION 2027 SPRING/SUMMER Supported by TGC」に乃木坂46の出演が決定！",
+      "caption": "",
+      "link": "https://www.nogizaka46.com/s/n46/news/detail/102498",
+      "pubdate": "2026/12/14 17:32:16",
+      "thumbnail": null,
+      "content": "2027年3月7日(日)に国立代々木競技場 第一体育館にて開催される「CREATEs presents IDOL RUNWAY COLLECTION 2027 SPRING/SUMMER Supported by TGC」に乃木坂46の出演が決定しました！<br /><br />出演者やチケットなどの詳細は、「CREATEs presents IDOL RUNWAY COLLECTION 2027 SPRING/SUMMER Supported by TGC」の公式サイト（<a href=\"https://idolrunwaycollection.jp/\" target=\"_blank\">https://idolrunwaycollection.jp/</a>）をご覧ください。<br /><br />■「CREATEs presents IDOL RUNWAY COLLECTION 2027 SPRING/SUMMER Supported by TGC」<br />日時：2027年3月7日(日)開場 11：00／開演 12：00／終了 16：00（予定）<br />会場：国立代々木競技場 第一体育館（〒150-0041 東京都渋谷区神南2-1-1）<br /><a href=\"https://idolrunwaycollection.jp/\" target=\"_blank\">https://idolrunwaycollection.jp/</a><br /><br /><img src=\"https://www.nogizaka46.com/files/46/news/102498_98807_1.png\" alt=\"\" width=\"1080\" height=\"1080\" />"
+    },
+    {
       "category": "photo_book",
       "code": "102496",
       "title": "岡本姫奈1st写真集の表紙を公開！タイトルは「運命のふりをして」に決定！",
@@ -473,5 +483,5 @@
       "content": "いつも「乃木坂46公式サイト」をご利用いただきまして、誠にありがとうございます。<br /><br />このたび、システムの安定性および安全性の向上を目的として、下記の日程でシステムメンテナンスを実施いたします。<br />メンテナンス期間中は、サイトへのアクセスおよび各種サービスをご利用いただけません。<br />お客様にはご不便、ご迷惑をおかけいたしますが、何卒ご理解とご協力のほどよろしくお願い申し上げます。<br /><br />■システムメンテナンス期間<br />2026年12月14日(月)23:00 ～ 12月15日(火)7:00（予定）<br />※作業状況により、メンテナンス終了時間が前後する場合がございます。<br /><br />今後も変わらぬご愛顧を賜りますようよろしくお願い申し上げます。"
     }
   ],
-  "count": "41"
+  "count": "42"
 }
