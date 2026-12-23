@@ -1,6 +1,16 @@
 {
   "news": [
     {
+      "category": "book",
+      "code": "102533",
+      "title": "「日経エンタテインメント! 乃木坂46 Special 2027」が2027年1月22日(金)に発売決定！",
+      "caption": "",
+      "link": "https://www.nogizaka46.com/s/n46/news/detail/102533",
+      "pubdate": "2026/12/23 13:30:00",
+      "thumbnail": null,
+      "content": "「日経エンタテインメント! 乃木坂46 Special 2027」が、2027年1月22日(金)に発売することが決定いたしました！<br /><br />3期生から6期生まで32名のメンバーたちがソロインタビューで2026年の活動を振り返り、27年の展望を語ります。<br />多数の撮り下ろしカットも収録！<br /><br />ぜひチェックしてみてください！<br /><br />【日経エンタテインメント! 乃木坂46 Special 2027】<br />2027年1月22日(金)発売<br />2,750円（税込）<br />＜特別付録＞43rdシングル選抜メンバークリアファイル<br /><br />・セブンネット<br /><a href=\"https://7net.omni7.jp/detail/1107801047.html\" target=\"_blank\">https://7net.omni7.jp/detail/1107801047.html</a><br /><br />・セブンネット限定版（43rdシングルアンダーメンバークリアファイル付き）<br /><a href=\"https://7net.omni7.jp/detail/1107801048.html\" target=\"_blank\">https://7net.omni7.jp/detail/1107801048.html</a><br /><br />・Amazon<br /><a href=\"https://www.amazon.co.jp/dp/4296221531\" target=\"_blank\">https://www.amazon.co.jp/dp/4296221531</a><br /><br />・楽天ブックス<br /><a href=\"http://books.rakuten.co.jp/rdt/item/?sid=213310&amp;sno=ISBN:9784296221530\" target=\"_blank\">http://books.rakuten.co.jp/rdt/item/?sid=213310&amp;sno=ISBN:9784296221530</a><br /><br />・HMV<br /><a href=\"https://www.hmv.co.jp/product/detail/17493846\" target=\"_blank\">https://www.hmv.co.jp/product/detail/17493846</a>"
+    },
+    {
       "category": "tieup",
       "code": "102532",
       "title": "イビデンのTVCMに井上和が出演！",
@@ -840,5 +850,5 @@
       "content": "いつも「乃木坂46公式サイト」をご利用いただきまして、誠にありがとうございます。<br /><br />このたび、システムの安定性および安全性の向上を目的として、下記の日程でシステムメンテナンスを実施いたします。<br />メンテナンス期間中は、サイトへのアクセスおよび各種サービスをご利用いただけません。<br />お客様にはご不便、ご迷惑をおかけいたしますが、何卒ご理解とご協力のほどよろしくお願い申し上げます。<br /><br />■システムメンテナンス期間<br />2026年12月14日(月)23:00 ～ 12月15日(火)7:00（予定）<br />※作業状況により、メンテナンス終了時間が前後する場合がございます。<br /><br />今後も変わらぬご愛顧を賜りますようよろしくお願い申し上げます。"
     }
   ],
-  "count": "76"
+  "count": "77"
 }
