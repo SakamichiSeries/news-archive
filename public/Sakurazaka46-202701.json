@@ -1,4 +1,18 @@
 {
-  "news": [],
-  "count": "0"
+  "news": [
+    {
+      "category": "media",
+      "code": "M02280",
+      "title": "1月7日(木)18:00〜「櫻坂チャンネル」にて「新春スペシャル！マリオカート ワールド最強&最弱メンバー決定戦【総出演】」の生配信が決定！",
+      "caption": "",
+      "link": "https://sakurazaka46.com/s/s46/news/detail/M02280",
+      "pubdate": "2027/01/02 18:00:00",
+      "tags": [
+        "kanji"
+      ],
+      "thumbnail": null,
+      "content": "1月7日(木)18:00〜「櫻坂チャンネル」にて「新春スペシャル！マリオカート ワールド最強&最弱メンバー決定戦【総出演】」の生配信が決定いたしました。ぜひご覧ください。<br /><br /><a href=\"https://youtube.com/live/MSIoSD0ZYRw\">櫻坂チャンネル「新春スペシャル！マリオカート ワールド最強&最弱メンバー決定戦【総出演】」生配信はコチラ</a><br /><div><br /><iframe width=\"640\" height=\"360\" src=\"https://www.youtube.com/embed/MSIoSD0ZYRw?si=yhzhfQ4KEVJqZEDj\" title=\"YouTube video player\" frameborder=\"0\" allow=\"accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share\" referrerpolicy=\"strict-origin-when-cross-origin\" allowfullscreen=\"allowfullscreen\"></iframe></div>"
+    }
+  ],
+  "count": "1"
 }
